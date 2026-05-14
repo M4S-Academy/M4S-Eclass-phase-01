@@ -1,0 +1,1 @@
+CREATE DATABASE m4s_academy;

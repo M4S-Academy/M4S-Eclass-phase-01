@@ -1,0 +1,2 @@
+-- Seed data placeholder
+-- Example roles: ADMIN, TEACHER, STUDENT

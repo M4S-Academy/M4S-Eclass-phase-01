@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: academy
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/m4s_academy
+    username: m4s_user
+    password: m4s_password
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: change-this-secret-key-in-production
+    access-token-expiration-ms: 900000
+    refresh-token-expiration-ms: 604800000
