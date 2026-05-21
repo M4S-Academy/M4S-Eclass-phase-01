@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "dev": "NODE_OPTIONS='--no-deprecation' next dev"
   },
   "lint-staged": {
     "src/**/*.{ts,tsx}": [

@@ -1,2 +1,0 @@
--- Initial database schema placeholder
--- Later you can add students, teachers, classes, payments, attendance tables here.
